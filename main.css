@@ -1,0 +1,248 @@
+/* Old style base */
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: #f5ecd7;
+  color: #3e2723;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+/* Header */
+.header {
+  background: #e0c097;
+  border-bottom: 2px solid #bfa06a;
+  box-shadow: none;
+  text-align: center;
+  padding: 2rem 0 1rem 0;
+  margin-bottom: 2rem;
+}
+
+.logo {
+  font-size: 6rem;
+  font-weight: bold;
+  color: #6d4c41;
+  font-family: "Georgia", serif;
+  letter-spacing: 2px;
+  margin: 0 0 1rem 0;
+}
+
+.header-controls {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Search */
+.search-input {
+  padding: 0.75rem 1.25rem;
+  border: 2px solid #bfa06a;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  width: 250px;
+  background: #f8f4e3;
+  color: #3e2723;
+  text-align: center;
+  font-family: "Georgia", serif;
+  margin-bottom: 0;
+}
+
+.cart-button {
+  background: #bfa06a;
+  color: #3e2723;
+  border: 2px solid #6d4c41;
+  border-radius: 0.25rem;
+  font-size: 1.2rem;
+  padding: 0.75rem 1.5rem;
+  margin-left: 0;
+}
+
+.cart-count {
+  color: #fff8e1;
+
+  font-size: 3rem;
+  font-weight: bold;
+
+  margin-left: 0.5rem;
+}
+
+.span.cart-count.zero {
+  color: #3e2723;
+}
+
+/* Controls */
+.controls {
+  background: #f8f4e3;
+  border-bottom: 2px solid #bfa06a;
+  padding: 1.5rem 0;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.control-group {
+  margin-bottom: 1rem;
+}
+
+.control-group label,
+.control-select {
+  font-family: "Georgia", serif;
+  font-size: 2rem;
+}
+
+.control-select {
+  border: 1px solid #bfa06a;
+  background: #f5ecd7;
+  border-radius: 0.25rem;
+  padding: 0.5rem 1rem;
+  text-align: center;
+  margin-left: 0.5rem;
+}
+
+/* Products grid */
+.products-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  padding: 1rem 0;
+}
+
+.product-card {
+  background: #fff8e1;
+  border: 2px solid #bfa06a;
+  border-radius: 0.25rem;
+  width: 280px;
+  margin: 0;
+  box-shadow: none;
+  transition: none;
+  padding: 1rem 0 1rem 0;
+}
+
+.product-image {
+  height: 180px;
+  background: #f8f4e3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.product-image img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+
+.product-content {
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.product-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #6d4c41;
+  font-family: "Georgia", serif;
+  margin-bottom: 0.5rem;
+}
+
+.product-category {
+  color: #8d6e63;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.product-price {
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #3e2723;
+  margin-bottom: 0.5rem;
+}
+
+.product-description {
+  color: #6d4c41;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.add-to-cart-btn {
+  width: 80%;
+  padding: 0.5rem;
+  background: #bfa06a;
+  color: #3e2723;
+  border: 2px solid #6d4c41;
+  border-radius: 0.25rem;
+  font-weight: bold;
+  font-size: 1rem;
+  margin: 0.5rem auto 0.5rem auto;
+  display: block;
+  transition: none;
+}
+
+.add-to-cart-btn:hover {
+  background: #e0c097;
+  cursor: pointer;
+  color: #3e2723;
+}
+
+/* Cart summary */
+.cart-summary {
+  background: #f8f4e3;
+  border: 2px solid #bfa06a;
+  border-radius: 0.25rem;
+  margin: 2rem auto;
+  padding: 1.5rem 1rem;
+  width: 320px;
+  text-align: center;
+  font-family: "Georgia", serif;
+}
+
+/* Loading, error, notification, no results */
+.loading,
+.no-results,
+.error-message,
+.notification {
+  text-align: center;
+  font-family: "Georgia", serif;
+  color: #6d4c41;
+  background: #f8f4e3;
+  border: 2px solid #bfa06a;
+  border-radius: 0.25rem;
+  margin: 2rem auto;
+  padding: 1.5rem 1rem;
+  width: 320px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .products-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 0;
+  }
+  .product-card {
+    width: 90vw;
+    padding: 1rem 0;
+  }
+  .cart-summary,
+  .loading,
+  .no-results,
+  .error-message,
+  .notification {
+    width: 90vw;
+    padding: 1rem 0.5rem;
+  }
+  .container {
+    padding: 0 0.5rem;
+  }
+}
